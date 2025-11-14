@@ -8,7 +8,10 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "pymilvus[model]>=2.6.3",
+    "milvus-lite>=2.5.1",
+    "pymilvus>=2.6.3",
+    "pymilvus-model>=0.3.2",
+    "scipy>=1.16.3",
 ]
 
 [project.scripts]
