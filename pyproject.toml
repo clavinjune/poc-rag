@@ -8,9 +8,12 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "langchain-community>=0.4.1",
+    "langchain-text-splitters>=1.0.0",
     "milvus-lite>=2.5.1",
     "pymilvus>=2.6.3",
     "pymilvus-model>=0.3.2",
+    "pypdf>=6.2.0",
     "scipy>=1.16.3",
 ]
 
